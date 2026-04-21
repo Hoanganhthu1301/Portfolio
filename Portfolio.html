@@ -1,0 +1,239 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div class="app">
+    <div class="navbar-wrap" id="navbarWrap">
+      <div class="container">
+        <nav class="nav">
+          <a href="#home" class="brand">Georgy</a>
+          <div class="nav-center">
+            <a class="active" href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#about">Resume</a>
+          </div>
+          <div class="nav-right">
+            <a href="#contact" class="contact-btn">Contact</a>
+            <button class="theme-toggle" id="themeToggle">&#9728;</button>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <section class="hero" id="home">
+      <div class="grid-overlay"></div>
+      <div class="container">
+        <div class="hero-center reveal">
+          <div class="avatar">
+            <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=500&q=80" alt="avatar">
+          </div>
+          <h1>Georgy Georgy</h1>
+          <div class="subrole">Data Sorcerer</div>
+          <p class="desc">
+            As a passionate data scientist, with expertise in machine learning, AI, and data analytics, I thrive on the challenges of exploring complex data landscapes and uncovering meaningful patterns that drive innovation.
+          </p>
+          <a href="#contact" class="contact-btn">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2>About Me</h2>
+          <div class="mini">Get to know me</div>
+        </div>
+
+        <div class="about-text">
+          <p>
+            Hi there! I'm [Your Name], a data scientist specializing in data analytics, predictive modeling, natural language processing, machine learning, and AI chatbots. With a passion for unraveling insights from complex datasets, I'm dedicated to helping businesses make informed decisions and stay ahead in today's data-driven world.
+          </p>
+          <p>
+            I bring a blend of technical expertise, hands-on experience, and a commitment to clear communication to every project. Whether it's uncovering hidden patterns, predicting future trends, or automating processes with AI, I'm here to help you harness the full potential of your data.
+          </p>
+          <p>
+            Let's work together to transform your data into actionable insights that drive real results. Get in touch, and let's start unlocking the power of your data today!
+          </p>
+          <a class="resume-btn" href="cv.pdf" download>Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>What I do</h2>
+          <div class="mini">My Services</div>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="icon">*</div>
+            <h3>Data Analytics & Visualization</h3>
+            <p>From data exploration to actionable insights, I design compelling dashboards and visual stories that illuminate trends, empower decision-making, and drive your business forward.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">*</div>
+            <h3>Predictive Analytics and Forecasting</h3>
+            <p>From data to foresight, I craft predictive analytics and forecasting solutions that empower strategic decisions and ensure future success.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">*</div>
+            <h3>Natural Language Processing</h3>
+            <p>From text to insight, I craft NLP solutions that decode language intricacies, enabling comprehension and empowering your business for success in the digital age.</p>
+          </div>
+
+          <div class="service-card wide">
+            <div>
+              <div class="icon">[]</div>
+              <h3>AI Chatbots</h3>
+              <p>From data to deployment, I build AI chatbot solutions that automate customer interactions, improve response times, and deliver intelligent support for your audience.</p>
+            </div>
+            <div class="brain"></div>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">[]</div>
+            <h3>Machine Learning</h3>
+            <p>From concept to automation, I craft machine learning solutions that uncover patterns and optimize decisions, driving your business into the era of intelligent automation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <div class="mini">Some of my work</div>
+        </div>
+
+        <div class="project-filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="machine-learning">Machine learning</button>
+          <button class="chip" data-filter="sql">Sql</button>
+          <button class="chip" data-filter="power-bi">Power BI</button>
+          <button class="chip" data-filter="all-lms">All LMS</button>
+          <button class="chip" data-filter="spatial-data-science">Spatial Data Science</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <div class="project-card" data-category="machine-learning">
+            <div class="project-thumb"><img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80" alt="project"></div>
+            <div class="project-title">Project name/description</div>
+            <div class="project-meta">Technology used</div>
+            <div class="arrow">&nearr;</div>
+          </div>
+
+          <div class="project-card" data-category="sql">
+            <div class="project-thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="project"></div>
+            <div class="project-title">Project name/description</div>
+            <div class="project-meta">Web Design / Usability Testing</div>
+            <div class="arrow">&nearr;</div>
+          </div>
+
+          <div class="project-card" data-category="power-bi">
+            <div class="project-thumb"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80" alt="project"></div>
+            <div class="project-title">Project name/description</div>
+            <div class="project-meta">Web Design / Usability Testing</div>
+            <div class="arrow">&nearr;</div>
+          </div>
+
+          <div class="project-card" data-category="all-lms">
+            <div class="project-thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="project"></div>
+            <div class="project-title">Educational Platform</div>
+            <div class="project-meta">Web Design / Usability Testing</div>
+            <div class="arrow">&nearr;</div>
+          </div>
+
+          <div class="project-card" data-category="machine-learning">
+            <div class="project-thumb"><img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=900&q=80" alt="project"></div>
+            <div class="project-title">Educational Platform</div>
+            <div class="project-meta">Web Design / Usability Testing</div>
+            <div class="arrow">&nearr;</div>
+          </div>
+
+          <div class="project-card" data-category="spatial-data-science">
+            <div class="project-thumb"><img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="project"></div>
+            <div class="project-title">Educational Platform</div>
+            <div class="project-meta">Web Design / Usability Testing</div>
+            <div class="arrow">&nearr;</div>
+          </div>
+        </div>
+
+        <div class="center-btn">
+          <button class="view-btn" id="viewAllBtn">View all</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Get In Touch</h2>
+          <div class="mini">Lets work together</div>
+        </div>
+
+        <form class="contact-wrap" id="contactForm">
+          <div class="field">
+            <label for="name">Name</label>
+            <input class="input" id="name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="example@email.com" required>
+          </div>
+          <div class="field">
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Web Design</option>
+              <option>Frontend</option>
+              <option>UI/UX</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+          </div>
+          <button class="submit-btn" type="submit">Get In Touch</button>
+          <div class="form-message" id="formMessage">Submitted successfully. Your message has been saved.</div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer reveal">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-big">Let's<br>Work Together -</div>
+          <div class="mail-box">Email: Georgy@gmail.com</div>
+        </div>
+        <div class="footer-bottom">
+          <div>&copy; 2023 all rights reserved.</div>
+          <div class="socials">
+            <a class="social" href="https://www.linkedin.com/" target="_blank">in</a>
+            <a class="social" href="https://www.instagram.com/" target="_blank">ig</a>
+            <a class="social" href="https://www.facebook.com/" target="_blank">f</a>
+            <a class="social" href="https://dribbble.com/" target="_blank">db</a>
+            <a class="social" href="https://x.com/" target="_blank">x</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
